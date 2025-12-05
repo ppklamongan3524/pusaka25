@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta http-equiv="x-ua-compatible" content="ie=edge" />
+  <title>Kegiatan - PUSAKA</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <!-- CSS PROYEK -->
+  <link rel="stylesheet" href="assets/css/bootstrap-5.0.0-beta1.min.css" />
+  <link rel="stylesheet" href="assets/css/lindy-uikit.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <style>
+    :root {
+      --purple:#6a5af9;
+      --purple-dark:#5b49ff;
+      --bg:linear-gradient(135deg,#FFF7FF,#EEF5FF); /* background pastel */
+    }
+
+    body {
+      margin:0;
+      font-family:"Poppins",sans-serif;
+      background:var(--bg);
+      -webkit-font-smoothing:antialiased;
+    }
+
+    /* NAVBAR */
+    .navbar-wrapper {
+      background: linear-gradient(135deg, #ffffff8c, rgba(250,250,255,0.35));
+      backdrop-filter: blur(8px) saturate(120%);
+      border-radius: 20px;
+      padding: 12px 18px;
+      box-shadow: 0 6px 20px rgba(100,64,255,0.06);
+      margin: 12px auto;
+      width: 95%;
+      border:1px solid rgba(255,255,255,0.45);
+    }
+    .navbar-top{display:flex;justify-content:space-between;align-items:center;gap:12px}
+    .navbar-title{font-weight:700;color:var(--purple);font-size:18px}
+    .navbar-links{display:flex;gap:8px;flex-wrap:wrap}
+    .navbar-links a{
+      text-decoration:none;color:var(--purple);
+      padding:6px 12px;border-radius:8px;
+      background:rgba(108,43,217,0.06);
+      border:1px solid rgba(108,43,217,0.06)
+    }
+    .navbar-links a.active{background:var(--purple);color:#fff}
+
+    /* PAGE LAYOUT */
+    .page-container{padding:20px 28px 60px;max-width:1100px;margin:auto}
+    h2.page-title{font-size:28px;font-weight:700;margin-bottom:15px}
+
+    /* GRID CARD */
+.app-grid{
+  display:grid;
+  grid-template-columns: repeat(4, 1fr); /* jadi 4 kolom */
+  gap:10px;
+  margin-top:15px;
+}
+.app-card p{
+  font-size:14px;
+  line-height:1.4;
+}
+
+    .app-card{
+      border-radius:12px;
+      padding:20px;
+      min-height:260px;
+      background:linear-gradient(135deg,rgba(255,255,255,0.88),rgba(245,246,255,0.82));
+      box-shadow:0 8px 22px rgba(93,80,255,0.06);
+      border:1px solid rgba(255,255,255,0.55);
+      transition:transform .25s ease, box-shadow .25s ease, background .25s ease;
+      cursor:pointer;
+    }
+
+    /* HOVER ANIMATION */
+    .app-card:hover {
+      transform:translateY(-6px) scale(1.03);
+      box-shadow:0 14px 40px rgba(120,120,120,0.15);
+      filter:brightness(1.07);
+    }
+    .app-card h5{font-size:18px;font-weight:700;margin-bottom:6px;color:#222;transition:.25s}
+    .app-card:hover h5{letter-spacing:1px}
+    .logo-wrap img{transition:.3s}
+    .app-card:hover .logo-wrap img{transform:scale(1.08) rotate(2deg)}
+
+    /* PASTEL WARNA PER KATEGORI */
+    .app-card:nth-child(1)  { background:#F8E7FF; }
+    .app-card:nth-child(2)  { background:#FFEEDA; }
+    .app-card:nth-child(3)  { background:#E8F6FF; }
+    .app-card:nth-child(4)  { background:#E4FFEE; }
+    .app-card:nth-child(5)  { background:#FFF4E4; }
+    .app-card:nth-child(6)  { background:#FAEFFF; }
+    .app-card:nth-child(7)  { background:#E9FFF9; }
+    .app-card:nth-child(8)  { background:#FFF0F5; }
+    .app-card:nth-child(9)  { background:#EDF4FF; }
+    .app-card:nth-child(10) { background:#FDF7E8; }
+    .app-card:nth-child(11) { background:#E9FDF3; }
+    .app-card:nth-child(12) { background:#FFEFF0; }
+    .app-card:nth-child(13) { background:#F6EDFF; }
+    .app-card:nth-child(14) { background:#E8F7FF; }
+
+    .logo-wrap{
+      height:80px;display:flex;justify-content:center;align-items:center;margin-bottom:10px
+    }
+    .logo-wrap img{height:70px;width:70px;object-fit:contain}
+  </style>
+</head>
+
+<body>
+
+<header>
+  <div class="navbar-wrapper">
+    <div class="navbar-top">
+      <div style="display:flex;align-items:center;">
+        <img src="assets/img/logo/logo.png" style="height:45px;margin-right:4px;">
+        <span class="fw-bold fs-4" style="letter-spacing:1px;color:#3A4BFF;">PUSAKA</span>
+      </div>
+
+      <div class="navbar-links">
+        <a href="index.html">Beranda</a>
+        <a href="dashboard anggaran.html">Dashboard Anggaran</a>
+        <a href="keuangan.html">Keuangan</a>
+        <a href="kepegawaian.html">Kepegawaian</a>
+        <a href="download.html">Download KAK</a>
+        <a href="kalender.html">Kalender Translok</a>
+        <a href="kegiatan.html" class="active">Kegiatan</a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main class="page-container">
+
+  <h2 class="page-title">GIAT UNGGUL BPS KABUPATEN LAMONGAN 2025</h2>
+
+  <!-- GRID GIAT UNGGUL -->
+  <div class="app-grid">
+
+    <div class="app-card" onclick="location.href='sikelar.html'">
+      <div class="logo-wrap"><img src="assets/img/giat/sikelar.png"></div>
+      <h5>SIKELAR (Sistem Ijin Keluar)</h5>
+      <p>Sistem digital untuk mempermudah dan menertibkan proses perizinan keluar kantor, meningkatkan efesiensi dan akuntabilitas pegawai.</p>
+    </div>
+
+    <div class="app-card" onclick="location.href='magis.html'">
+      <div class="logo-wrap"><img src="assets/img/giat/magis.png"></div>
+      <h5>MAGIS (Jum`at Berbagi Makananan Gratis)</h5>
+      <p>Gerakan sosial rutin setiap jum`at berbasis kepedulian untuk berbagi dan membantu sesama, menumbuhkan semangat empati lingkungan kerja.</p>
+    </div>
+
+    <div class="app-card" onclick="location.href='berkatan.html'">
+      <div class="logo-wrap"><img src="assets/img/giat/berkatan.png"></div>
+      <h5>BERKATAN (Berbagi Meningkatkan Pengetahuan)</h5>
+      <p>Forum berbagi pengetahuan internal yang dilakukan satu bulan sekali untuk mengimplementasikan nilai BerAKHLAK "Kompeten', meningkatkan wawasan dan keahlian bersama.</p>
+    </div>
+
+    <div class="app-card" onclick="location.href='prakarya.html'">
+      <div class="logo-wrap"><img src="assets/img/giat/prakarya.png"></div>
+      <h5>PRAKARYA (Praktek Mahasiswa Kerja Berkarya)</h5>
+      <p>Program magang berbasis kolaborasi Pentahelix yang memberi kesempatan bagi mahasiswa untuk berkarya dan mendapatkan pengalaman kerja nyata di lingkungan BPS.</p>
+    </div>
+
+    <div class="app-card" onclick="location.href='apel.html'">
+      <div class="logo-wrap"><img src="assets/img/giat/apelmanis.png"></div>
+      <h5>APEL MANIS (Apel Pagi Ramah dan Sinergis)</h5>
+      <p>Kegiatan apel pagi yang dilaksanakan dalam suasana ramah dan sinergis untuk menyampaikan arahan pimpinan dan memperkuat soliditas tim.</p>
+    </div>
+
+    <div class="app-card" onclick="location.href='shojari.html'">
+      <div class="logo-wrap"><img src="assets/img/giat/shojari.png"></div>
+      <h5>SHOJARI (Sholat Jama`ah Setiap Hari)</h5>
+      <p>Membentuk jiwa asa lebih beriman dan beragama serta meningkatkan kedisiplinan melalui sholat berjama'ah tepat waktu.</p>
+    </div>
+
+    <div class="app-card" onclick="location.href='harmonis.html'">
+      <div class="logo-wrap"><img src="assets/img/giat/harmonis.png"></div>
+      <h5>HARMONIS (Hari Jumat Olahraga Ngobrol Santai dan Asyik)</h5>
+      <p>Program untuk menjaga kebugaran dan mempererat tali persaudaraan antar pegawai melalui berbagai kegiatan santai dan menyehatkan setiap hari Jumat.</p>
+    </div>
+
+    <div class="app-card" onclick="location.href='pusaka-kegiatan.html'">
+      <div class="logo-wrap"><img src="assets/img/giat/pusaka.png"></div>
+      <h5>PUSAKA (Kumpulan Situs, Aplikasi dan Kegiatan Umum)</h5>
+      <p>Merupakan kompilasi kegiatan Tim Umum, kepegawaian, keuangan BMN dan segala bentuk persyaratan pencairan keuangan.</p>
+    </div>
+
+    <div class="app-card" onclick="location.href='terataiku.html'">
+      <div class="logo-wrap"><img src="assets/img/giat/terataiku.png"></div>
+      <h5>TERATAIKU (Setetes Darah Tanda kasih untuk Kehidupan)</h5>
+      <p>Giat kemanusiaan melalui kegiatan donor darah rutin 2 bulan sekali, sebagai wujud nyata kepedulian pegawai untuk menyelamatkan kehidupan sesama.</p>
+    </div>
+
+    <div class="app-card" onclick="location.href='doktoral.html'">
+      <div class="logo-wrap"><img src="assets/img/giat/doktoral.png"></div>
+      <h5>DOKTORAL (Dokumentasi Pembinaan Statistik Sektoral)</h5>
+      <p>Sistem untuk mendokumentasikan setiap kegiatan pembinaan statistik sektoral, menciptakan arsip pengetahuan yang terstruktur bagi BPS dan mitra OPD.</p>
+    </div>
+
+    <div class="app-card" onclick="location.href='citalla.html'">
+      <div class="logo-wrap"><img src="assets/img/giat/citala.png"></div>
+      <h5>CITALA (Cinta Data Lamongan)</h5>
+      <p>Program kolaboratif untuk menyebarkan semangat cinta data dan meningkatkan literasi statistik di tengah masyarakat serta mitra kerja di Lamongan.</p>
+    </div>
+
+    <div class="app-card" onclick="location.href='ratingku.html'">
+      <div class="logo-wrap"><img src="assets/img/giat/ratingku.png"></div>
+      <h5>RATINGKU (Rapat Monitoring Kinerja Bulanan)</h5>
+      <p>Forum evaluasi dan perencanaan kerja bulanan yang dipimpin langsung oleh Kepala BPS untuk memastikan pencapaian target dan sinergi kinerja.</p>
+    </div>
+
+    <div class="app-card" onclick="location.href='employee.html'">
+      <div class="logo-wrap"><img src="assets/img/giat/employee.png"></div>
+      <h5>EMPLOYEE OF THE QUARTER</h5>
+      <p>Program penghargaan bergengsi yang diberikan setiap tiga bulan kepada pegawai dengan kinerja dan dedikasi terbaik sebagai bentuk apresiasi dan motivasi.</p>
+    </div>
+
+        <div class="app-card" onclick="window.open('https://sites.google.com/view/medianbpskablamongan/home', '_blank')">
+      <div class="logo-wrap"><img src="assets/img/giat/median.png"></div>
+      <h5>MEDIAN (Memahami Data dan Indikator Pilihan)</h5>
+      <p>Platform interaktif yang memudahkan penggunaan untuk memilih, memilah, dan memanfaatkan data serta indikator pilihan sesuai kebutuhan analisis.</p>
+    </div>
+
+    <div class="app-card" onclick="location.href='pusaka-kegiatan.html'">
+      <div class="logo-wrap"><img src="assets/img/giat/sipmama.png"></div>
+      <h5>SIPMAMA</h5>
+      <p>Sistem Penerimaan Mahasiswa Magang.</p>
+    </div>
+
+  </div>
+</main>
+
+</body>
+</html>
